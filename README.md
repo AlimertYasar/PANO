@@ -3,6 +3,7 @@
 Bu proje Web Geliştirme Javascript ödevi kapsamında,
 React + TypeScript + Tailwind kullanılarak geliştirilmiş,
 TODO benzeri bir görev takip uygulamasıdır.
+Netlify Link : https://pano-similar-to-todo.netlify.app/
 
 ## Kullanılan Teknolojiler
 - React + TypeScript
